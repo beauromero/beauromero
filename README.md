@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Beau 👋
 
-<!--
-**beauromero/beauromero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a product manager who also builds, turning rough ideas into clear product specs and working software.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full-stack web apps with Django, React, and Next.js
+- Native iOS apps with SwiftUI
+- AI-powered workflows and automations
+- Python cron jobs, background workers, and data pipelines
+- Product specs, user flows, and implementation plans
+
+## Infrastructure
+
+I deploy and operate products using tools including:
+
+- DigitalOcean
+- Cloudflare
+- Supabase
+- GitHub Actions
+- n8n
+
+## Selected work
+
+- **Prosebox** — rebuilt and operate a Django-based writing platform
+- **Ulpengo** — a goal-tracking application
+- **Unwind** — an iOS activity tracker for reactive dog owners
+
+## Background
+
+I spent seven years in senior product management at LegalZoom, where I launched and scaled new subscription products and led established product lines.
+
+My background spans software, product management, business strategy, and human-centered design. I’ve also taught product strategy and business design at the Austin Center for Design (AC4D).
+
+📍 Austin, Texas
