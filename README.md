@@ -1,6 +1,6 @@
 # Hi, I'm Beau 👋
 
-I'm a product manager who also builds, turning rough ideas into clear product specs and working software.
+I’m a product manager who likes making things, whether it’s a consumer app, a client tool, or something I just want to exist.
 
 ## What I build
 
@@ -8,28 +8,30 @@ I'm a product manager who also builds, turning rough ideas into clear product sp
 - Native iOS apps with SwiftUI
 - AI-powered workflows and automations
 - Python cron jobs, background workers, and data pipelines
+- Wix Studio websites with custom Velo features and integrations
 - Product specs, user flows, and implementation plans
 
 ## Infrastructure
 
 I deploy and operate products using tools including:
 
-- DigitalOcean
-- Cloudflare
-- Supabase
-- GitHub Actions
-- n8n
+- DigitalOcean for application hosting, databases, storage, and servers
+- Supabase for databases, authentication, and backend services
+- Cloudflare for DNS, edge services, and application security
+- Xcode, SwiftUI, SwiftData, and Xcode Cloud for Apple platforms
+- GitHub Actions for CI/CD
+- n8n for workflow automation
 
 ## Selected work
 
-- **Prosebox** — rebuilt and operate a Django-based writing platform
-- **Ulpengo** — a goal-tracking application
-- **Unwind** — an iOS activity tracker for reactive dog owners
+- **[Unwind](https://unwindbehavior.com)**: an iOS activity tracker for reactive dog owners
+- **[Prosebox](https://prosebox.net)**: rebuilt and operate a Django-based writing platform
+- **Ulpengo**: a goal-tracking application
 
 ## Background
 
-I spent seven years in senior product management at LegalZoom, where I launched and scaled new subscription products and led established product lines.
+I’ve spent more than a decade building and leading digital products, including seven years at LegalZoom, where I launched and scaled a subscription product and led established product lines.
 
-My background spans software, product management, business strategy, and human-centered design. I’ve also taught product strategy and business design at the Austin Center for Design (AC4D).
+My work spans product strategy, software, business strategy, and human-centered design. I’ve also taught product strategy and business design at the Austin Center for Design (Ac4D).
 
 📍 Austin, Texas
