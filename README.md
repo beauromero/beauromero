@@ -1,6 +1,6 @@
 # Hi, I'm Beau 👋
 
-I’m a product manager who likes making things, whether it’s a consumer app, a client tool, or something I just want to exist.
+I’m a product manager who likes making things, whether it’s a consumer app, an internal tool, or something I just want to exist.
 
 ## What I build
 
@@ -25,13 +25,13 @@ I deploy and operate products using tools including:
 ## Selected work
 
 - **[Unwind](https://unwindbehavior.com)**: an iOS activity tracker for reactive dog owners
-- **[Prosebox](https://prosebox.net)**: rebuilt and operate a Django-based writing platform
-- **Ulpengo**: a goal-tracking application
-
+- **Prosebox**: rebuilt and operate a Django-based writing platform
+- **Radar**: AI procurement intelligence tool on the Claude API, built for RGLR Collective
+  
 ## Background
 
-I’ve spent more than a decade building and leading digital products, including seven years at LegalZoom, where I launched and scaled a subscription product and led established product lines.
+I’ve spent more than a decade building and growing digital products, including LegalZoom, where I launched and scaled a subscription product and ran the company’s core business formation offerings.
 
-My work spans product strategy, software, business strategy, and human-centered design. I’ve also taught product strategy and business design at the Austin Center for Design (Ac4D).
+My work spans product strategy, software, business strategy, and human-centered design. I’ve also taught product strategy and business design at the Austin Center for Design (AC4D).
 
 📍 Austin, Texas
